@@ -1,2 +1,5 @@
 # grid-meter
-Lightweight Erlang utilities and helpers (grid-meter)
+
+Lightweight `Erlang` utilities maintained by @shadow-node9.
+
+- Focus: Working on data ingestion, streaming ETL, and schema evolution.
